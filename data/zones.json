@@ -1,0 +1,2784 @@
+{
+  "zone_coordinates": {
+    "Antarctica/South_Pole": [
+      0.0,
+      -90.0
+    ],
+    "Australia/Currie": [
+      143.86667,
+      -39.93333
+    ],
+    "America/Montreal": [
+      -73.56667,
+      45.51667
+    ],
+    "America/Nipigon": [
+      -88.26667,
+      49.01667
+    ],
+    "America/Thunder_Bay": [
+      -89.25,
+      48.38333
+    ],
+    "America/Pangnirtung": [
+      -65.73333,
+      66.13333
+    ],
+    "America/Rainy_River": [
+      -94.56667,
+      48.71667
+    ],
+    "America/Yellowknife": [
+      -114.35,
+      62.45
+    ],
+    "Asia/Harbin": [
+      126.68333,
+      45.75
+    ],
+    "Asia/Chongqing": [
+      106.58333,
+      29.56667
+    ],
+    "Asia/Kashgar": [
+      75.98333,
+      39.48333
+    ],
+    "Africa/Asmera": [
+      38.88333,
+      15.33333
+    ],
+    "Pacific/Yap": [
+      138.13333,
+      9.51667
+    ],
+    "Pacific/Truk": [
+      151.78333,
+      7.41667
+    ],
+    "Pacific/Ponape": [
+      158.21667,
+      6.96667
+    ],
+    "Europe/Belfast": [
+      -5.91667,
+      54.58333
+    ],
+    "Pacific/Enderbury": [
+      -171.08333,
+      -3.13333
+    ],
+    "Africa/Timbuktu": [
+      -3.01667,
+      14.76667
+    ],
+    "Asia/Choibalsan": [
+      114.5,
+      48.06667
+    ],
+    "America/Santa_Isabel": [
+      -114.86667,
+      30.3
+    ],
+    "Atlantic/Jan_Mayen": [
+      -8.08333,
+      70.98333
+    ],
+    "Europe/Uzhgorod": [
+      22.3,
+      48.61667
+    ],
+    "Europe/Zaporozhye": [
+      35.16667,
+      47.83333
+    ],
+    "Pacific/Johnston": [
+      -169.51667,
+      16.75
+    ],
+    "America/Shiprock": [
+      -108.68639,
+      36.78556
+    ],
+    "Europe/Andorra": [
+      1.51667,
+      42.5
+    ],
+    "Asia/Dubai": [
+      55.3,
+      25.3
+    ],
+    "Asia/Kabul": [
+      69.2,
+      34.51667
+    ],
+    "America/Antigua": [
+      -61.8,
+      17.05
+    ],
+    "America/Anguilla": [
+      -63.06667,
+      18.2
+    ],
+    "Europe/Tirane": [
+      19.83333,
+      41.33333
+    ],
+    "Asia/Yerevan": [
+      44.5,
+      40.18333
+    ],
+    "Africa/Luanda": [
+      13.23333,
+      -8.8
+    ],
+    "Antarctica/McMurdo": [
+      166.6,
+      -77.83333
+    ],
+    "Antarctica/Casey": [
+      110.51667,
+      -66.28333
+    ],
+    "Antarctica/Davis": [
+      77.96667,
+      -68.58333
+    ],
+    "Antarctica/DumontDUrville": [
+      140.01667,
+      -66.66667
+    ],
+    "Antarctica/Mawson": [
+      62.88333,
+      -67.6
+    ],
+    "Antarctica/Palmer": [
+      -64.1,
+      -64.8
+    ],
+    "Antarctica/Rothera": [
+      -68.13333,
+      -67.56667
+    ],
+    "Antarctica/Syowa": [
+      39.59,
+      -69.00611
+    ],
+    "Antarctica/Troll": [
+      2.535,
+      -72.01139
+    ],
+    "Antarctica/Vostok": [
+      106.9,
+      -78.4
+    ],
+    "America/Argentina/Buenos_Aires": [
+      -58.45,
+      -34.6
+    ],
+    "America/Argentina/Cordoba": [
+      -64.18333,
+      -31.4
+    ],
+    "America/Argentina/Salta": [
+      -65.41667,
+      -24.78333
+    ],
+    "America/Argentina/Jujuy": [
+      -65.3,
+      -24.18333
+    ],
+    "America/Argentina/Tucuman": [
+      -65.21667,
+      -26.81667
+    ],
+    "America/Argentina/Catamarca": [
+      -65.78333,
+      -28.46667
+    ],
+    "America/Argentina/La_Rioja": [
+      -66.85,
+      -29.43333
+    ],
+    "America/Argentina/San_Juan": [
+      -68.51667,
+      -31.53333
+    ],
+    "America/Argentina/Mendoza": [
+      -68.81667,
+      -32.88333
+    ],
+    "America/Argentina/San_Luis": [
+      -66.35,
+      -33.31667
+    ],
+    "America/Argentina/Rio_Gallegos": [
+      -69.21667,
+      -51.63333
+    ],
+    "America/Argentina/Ushuaia": [
+      -68.3,
+      -54.8
+    ],
+    "Pacific/Pago_Pago": [
+      -170.7,
+      -14.26667
+    ],
+    "Europe/Vienna": [
+      16.33333,
+      48.21667
+    ],
+    "Australia/Lord_Howe": [
+      159.08333,
+      -31.55
+    ],
+    "Antarctica/Macquarie": [
+      158.95,
+      -54.5
+    ],
+    "Australia/Hobart": [
+      147.31667,
+      -42.88333
+    ],
+    "Australia/Melbourne": [
+      144.96667,
+      -37.81667
+    ],
+    "Australia/Sydney": [
+      151.21667,
+      -33.86667
+    ],
+    "Australia/Broken_Hill": [
+      141.45,
+      -31.95
+    ],
+    "Australia/Brisbane": [
+      153.03333,
+      -27.46667
+    ],
+    "Australia/Lindeman": [
+      149.0,
+      -20.26667
+    ],
+    "Australia/Adelaide": [
+      138.58333,
+      -34.91667
+    ],
+    "Australia/Darwin": [
+      130.83333,
+      -12.46667
+    ],
+    "Australia/Perth": [
+      115.85,
+      -31.95
+    ],
+    "Australia/Eucla": [
+      128.86667,
+      -31.71667
+    ],
+    "America/Aruba": [
+      -69.96667,
+      12.5
+    ],
+    "Europe/Mariehamn": [
+      19.95,
+      60.1
+    ],
+    "Asia/Baku": [
+      49.85,
+      40.38333
+    ],
+    "Europe/Sarajevo": [
+      18.41667,
+      43.86667
+    ],
+    "America/Barbados": [
+      -59.61667,
+      13.1
+    ],
+    "Asia/Dhaka": [
+      90.41667,
+      23.71667
+    ],
+    "Europe/Brussels": [
+      4.33333,
+      50.83333
+    ],
+    "Africa/Ouagadougou": [
+      -1.51667,
+      12.36667
+    ],
+    "Europe/Sofia": [
+      23.31667,
+      42.68333
+    ],
+    "Asia/Bahrain": [
+      50.58333,
+      26.38333
+    ],
+    "Africa/Bujumbura": [
+      29.36667,
+      -3.38333
+    ],
+    "Africa/Porto-Novo": [
+      2.61667,
+      6.48333
+    ],
+    "America/St_Barthelemy": [
+      -62.85,
+      17.88333
+    ],
+    "Atlantic/Bermuda": [
+      -64.76667,
+      32.28333
+    ],
+    "Asia/Brunei": [
+      114.91667,
+      4.93333
+    ],
+    "America/La_Paz": [
+      -68.15,
+      -16.5
+    ],
+    "America/Kralendijk": [
+      -68.27667,
+      12.15083
+    ],
+    "America/Noronha": [
+      -32.41667,
+      -3.85
+    ],
+    "America/Belem": [
+      -48.48333,
+      -1.45
+    ],
+    "America/Fortaleza": [
+      -38.5,
+      -3.71667
+    ],
+    "America/Recife": [
+      -34.9,
+      -8.05
+    ],
+    "America/Araguaina": [
+      -48.2,
+      -7.2
+    ],
+    "America/Maceio": [
+      -35.71667,
+      -9.66667
+    ],
+    "America/Bahia": [
+      -38.51667,
+      -12.98333
+    ],
+    "America/Sao_Paulo": [
+      -46.61667,
+      -23.53333
+    ],
+    "America/Campo_Grande": [
+      -54.61667,
+      -20.45
+    ],
+    "America/Cuiaba": [
+      -56.08333,
+      -15.58333
+    ],
+    "America/Santarem": [
+      -54.86667,
+      -2.43333
+    ],
+    "America/Porto_Velho": [
+      -63.9,
+      -8.76667
+    ],
+    "America/Boa_Vista": [
+      -60.66667,
+      2.81667
+    ],
+    "America/Manaus": [
+      -60.01667,
+      -3.13333
+    ],
+    "America/Eirunepe": [
+      -69.86667,
+      -6.66667
+    ],
+    "America/Rio_Branco": [
+      -67.8,
+      -9.96667
+    ],
+    "America/Nassau": [
+      -77.35,
+      25.08333
+    ],
+    "Asia/Thimphu": [
+      89.65,
+      27.46667
+    ],
+    "Africa/Gaborone": [
+      25.91667,
+      -24.65
+    ],
+    "Europe/Minsk": [
+      27.56667,
+      53.9
+    ],
+    "America/Belize": [
+      -88.2,
+      17.5
+    ],
+    "America/St_Johns": [
+      -52.71667,
+      47.56667
+    ],
+    "America/Halifax": [
+      -63.6,
+      44.65
+    ],
+    "America/Glace_Bay": [
+      -59.95,
+      46.2
+    ],
+    "America/Moncton": [
+      -64.78333,
+      46.1
+    ],
+    "America/Goose_Bay": [
+      -60.41667,
+      53.33333
+    ],
+    "America/Blanc-Sablon": [
+      -57.11667,
+      51.41667
+    ],
+    "America/Toronto": [
+      -79.38333,
+      43.65
+    ],
+    "America/Iqaluit": [
+      -68.46667,
+      63.73333
+    ],
+    "America/Atikokan": [
+      -91.62167,
+      48.75861
+    ],
+    "America/Winnipeg": [
+      -97.15,
+      49.88333
+    ],
+    "America/Resolute": [
+      -94.82917,
+      74.69556
+    ],
+    "America/Rankin_Inlet": [
+      -92.08306,
+      62.81667
+    ],
+    "America/Regina": [
+      -104.65,
+      50.4
+    ],
+    "America/Swift_Current": [
+      -107.83333,
+      50.28333
+    ],
+    "America/Edmonton": [
+      -113.46667,
+      53.55
+    ],
+    "America/Cambridge_Bay": [
+      -105.05278,
+      69.11389
+    ],
+    "America/Inuvik": [
+      -133.71667,
+      68.34972
+    ],
+    "America/Vancouver": [
+      -123.11667,
+      49.26667
+    ],
+    "America/Creston": [
+      -116.51667,
+      49.1
+    ],
+    "America/Dawson_Creek": [
+      -120.23333,
+      55.76667
+    ],
+    "America/Fort_Nelson": [
+      -122.7,
+      58.8
+    ],
+    "America/Whitehorse": [
+      -135.05,
+      60.71667
+    ],
+    "America/Dawson": [
+      -139.41667,
+      64.06667
+    ],
+    "Indian/Cocos": [
+      96.91667,
+      -12.16667
+    ],
+    "Africa/Kinshasa": [
+      15.3,
+      -4.3
+    ],
+    "Africa/Lubumbashi": [
+      27.46667,
+      -11.66667
+    ],
+    "Africa/Bangui": [
+      18.58333,
+      4.36667
+    ],
+    "Africa/Brazzaville": [
+      15.28333,
+      -4.26667
+    ],
+    "Europe/Zurich": [
+      8.53333,
+      47.38333
+    ],
+    "Africa/Abidjan": [
+      -4.03333,
+      5.31667
+    ],
+    "Pacific/Rarotonga": [
+      -159.76667,
+      -21.23333
+    ],
+    "America/Santiago": [
+      -70.66667,
+      -33.45
+    ],
+    "America/Coyhaique": [
+      -72.06667,
+      -45.56667
+    ],
+    "America/Punta_Arenas": [
+      -70.91667,
+      -53.15
+    ],
+    "Pacific/Easter": [
+      -109.43333,
+      -27.15
+    ],
+    "Africa/Douala": [
+      9.7,
+      4.05
+    ],
+    "Asia/Shanghai": [
+      121.46667,
+      31.23333
+    ],
+    "Asia/Urumqi": [
+      87.58333,
+      43.8
+    ],
+    "America/Bogota": [
+      -74.08333,
+      4.6
+    ],
+    "America/Costa_Rica": [
+      -84.08333,
+      9.93333
+    ],
+    "America/Havana": [
+      -82.36667,
+      23.13333
+    ],
+    "Atlantic/Cape_Verde": [
+      -23.51667,
+      14.91667
+    ],
+    "America/Curacao": [
+      -69.0,
+      12.18333
+    ],
+    "Indian/Christmas": [
+      105.71667,
+      -10.41667
+    ],
+    "Asia/Nicosia": [
+      33.36667,
+      35.16667
+    ],
+    "Asia/Famagusta": [
+      33.95,
+      35.11667
+    ],
+    "Europe/Prague": [
+      14.43333,
+      50.08333
+    ],
+    "Europe/Berlin": [
+      13.36667,
+      52.5
+    ],
+    "Europe/Busingen": [
+      8.68333,
+      47.7
+    ],
+    "Africa/Djibouti": [
+      43.15,
+      11.6
+    ],
+    "Europe/Copenhagen": [
+      12.58333,
+      55.66667
+    ],
+    "America/Dominica": [
+      -61.4,
+      15.3
+    ],
+    "America/Santo_Domingo": [
+      -69.9,
+      18.46667
+    ],
+    "Africa/Algiers": [
+      3.05,
+      36.78333
+    ],
+    "America/Guayaquil": [
+      -79.83333,
+      -2.16667
+    ],
+    "Pacific/Galapagos": [
+      -89.6,
+      -0.9
+    ],
+    "Europe/Tallinn": [
+      24.75,
+      59.41667
+    ],
+    "Africa/Cairo": [
+      31.25,
+      30.05
+    ],
+    "Africa/El_Aaiun": [
+      -13.2,
+      27.15
+    ],
+    "Africa/Asmara": [
+      38.88333,
+      15.33333
+    ],
+    "Europe/Madrid": [
+      -3.68333,
+      40.4
+    ],
+    "Africa/Ceuta": [
+      -5.31667,
+      35.88333
+    ],
+    "Atlantic/Canary": [
+      -15.4,
+      28.1
+    ],
+    "Africa/Addis_Ababa": [
+      38.7,
+      9.03333
+    ],
+    "Europe/Helsinki": [
+      24.96667,
+      60.16667
+    ],
+    "Pacific/Fiji": [
+      178.41667,
+      -18.13333
+    ],
+    "Atlantic/Stanley": [
+      -57.85,
+      -51.7
+    ],
+    "Pacific/Chuuk": [
+      151.78333,
+      7.41667
+    ],
+    "Pacific/Pohnpei": [
+      158.21667,
+      6.96667
+    ],
+    "Pacific/Kosrae": [
+      162.98333,
+      5.31667
+    ],
+    "Atlantic/Faroe": [
+      -6.76667,
+      62.01667
+    ],
+    "Europe/Paris": [
+      2.33333,
+      48.86667
+    ],
+    "Africa/Libreville": [
+      9.45,
+      0.38333
+    ],
+    "Europe/London": [
+      -0.12528,
+      51.50833
+    ],
+    "America/Grenada": [
+      -61.75,
+      12.05
+    ],
+    "Asia/Tbilisi": [
+      44.81667,
+      41.71667
+    ],
+    "America/Cayenne": [
+      -52.33333,
+      4.93333
+    ],
+    "Europe/Guernsey": [
+      -2.53611,
+      49.45472
+    ],
+    "Africa/Accra": [
+      -0.21667,
+      5.55
+    ],
+    "Europe/Gibraltar": [
+      -5.35,
+      36.13333
+    ],
+    "America/Nuuk": [
+      -51.73333,
+      64.18333
+    ],
+    "America/Danmarkshavn": [
+      -18.66667,
+      76.76667
+    ],
+    "America/Scoresbysund": [
+      -21.96667,
+      70.48333
+    ],
+    "America/Thule": [
+      -68.78333,
+      76.56667
+    ],
+    "Africa/Banjul": [
+      -16.65,
+      13.46667
+    ],
+    "Africa/Conakry": [
+      -13.71667,
+      9.51667
+    ],
+    "America/Guadeloupe": [
+      -61.53333,
+      16.23333
+    ],
+    "Africa/Malabo": [
+      8.78333,
+      3.75
+    ],
+    "Europe/Athens": [
+      23.71667,
+      37.96667
+    ],
+    "Atlantic/South_Georgia": [
+      -36.53333,
+      -54.26667
+    ],
+    "America/Guatemala": [
+      -90.51667,
+      14.63333
+    ],
+    "Pacific/Guam": [
+      144.75,
+      13.46667
+    ],
+    "Africa/Bissau": [
+      -15.58333,
+      11.85
+    ],
+    "America/Guyana": [
+      -58.16667,
+      6.8
+    ],
+    "Asia/Hong_Kong": [
+      114.15,
+      22.28333
+    ],
+    "America/Tegucigalpa": [
+      -87.21667,
+      14.1
+    ],
+    "Europe/Zagreb": [
+      15.96667,
+      45.8
+    ],
+    "America/Port-au-Prince": [
+      -72.33333,
+      18.53333
+    ],
+    "Europe/Budapest": [
+      19.08333,
+      47.5
+    ],
+    "Asia/Jakarta": [
+      106.8,
+      -6.16667
+    ],
+    "Asia/Pontianak": [
+      109.33333,
+      -0.03333
+    ],
+    "Asia/Makassar": [
+      119.4,
+      -5.11667
+    ],
+    "Asia/Jayapura": [
+      140.7,
+      -2.53333
+    ],
+    "Europe/Dublin": [
+      -6.25,
+      53.33333
+    ],
+    "Asia/Jerusalem": [
+      35.22389,
+      31.78056
+    ],
+    "Europe/Isle_of_Man": [
+      -4.46667,
+      54.15
+    ],
+    "Asia/Kolkata": [
+      88.36667,
+      22.53333
+    ],
+    "Indian/Chagos": [
+      72.41667,
+      -7.33333
+    ],
+    "Asia/Baghdad": [
+      44.41667,
+      33.35
+    ],
+    "Asia/Tehran": [
+      51.43333,
+      35.66667
+    ],
+    "Atlantic/Reykjavik": [
+      -21.85,
+      64.15
+    ],
+    "Europe/Rome": [
+      12.48333,
+      41.9
+    ],
+    "Europe/Jersey": [
+      -2.10667,
+      49.18361
+    ],
+    "America/Jamaica": [
+      -76.79333,
+      17.96806
+    ],
+    "Asia/Amman": [
+      35.93333,
+      31.95
+    ],
+    "Asia/Tokyo": [
+      139.74472,
+      35.65444
+    ],
+    "Africa/Nairobi": [
+      36.81667,
+      -1.28333
+    ],
+    "Asia/Bishkek": [
+      74.6,
+      42.9
+    ],
+    "Asia/Phnom_Penh": [
+      104.91667,
+      11.55
+    ],
+    "Pacific/Tarawa": [
+      173.0,
+      1.41667
+    ],
+    "Pacific/Kanton": [
+      -171.71667,
+      -2.78333
+    ],
+    "Pacific/Kiritimati": [
+      -157.33333,
+      1.86667
+    ],
+    "Indian/Comoro": [
+      43.26667,
+      -11.68333
+    ],
+    "America/St_Kitts": [
+      -62.71667,
+      17.3
+    ],
+    "Asia/Pyongyang": [
+      125.75,
+      39.01667
+    ],
+    "Asia/Seoul": [
+      126.96667,
+      37.55
+    ],
+    "Asia/Kuwait": [
+      47.98333,
+      29.33333
+    ],
+    "America/Cayman": [
+      -81.38333,
+      19.3
+    ],
+    "Asia/Almaty": [
+      76.95,
+      43.25
+    ],
+    "Asia/Qyzylorda": [
+      65.46667,
+      44.8
+    ],
+    "Asia/Qostanay": [
+      63.61667,
+      53.2
+    ],
+    "Asia/Aqtobe": [
+      57.16667,
+      50.28333
+    ],
+    "Asia/Aqtau": [
+      50.26667,
+      44.51667
+    ],
+    "Asia/Atyrau": [
+      51.93333,
+      47.11667
+    ],
+    "Asia/Oral": [
+      51.35,
+      51.21667
+    ],
+    "Asia/Vientiane": [
+      102.6,
+      17.96667
+    ],
+    "Asia/Beirut": [
+      35.5,
+      33.88333
+    ],
+    "America/St_Lucia": [
+      -61.0,
+      14.01667
+    ],
+    "Europe/Vaduz": [
+      9.51667,
+      47.15
+    ],
+    "Asia/Colombo": [
+      79.85,
+      6.93333
+    ],
+    "Africa/Monrovia": [
+      -10.78333,
+      6.3
+    ],
+    "Africa/Maseru": [
+      27.5,
+      -29.46667
+    ],
+    "Europe/Vilnius": [
+      25.31667,
+      54.68333
+    ],
+    "Europe/Luxembourg": [
+      6.15,
+      49.6
+    ],
+    "Europe/Riga": [
+      24.1,
+      56.95
+    ],
+    "Africa/Tripoli": [
+      13.18333,
+      32.9
+    ],
+    "Africa/Casablanca": [
+      -7.58333,
+      33.65
+    ],
+    "Europe/Monaco": [
+      7.38333,
+      43.7
+    ],
+    "Europe/Chisinau": [
+      28.83333,
+      47.0
+    ],
+    "Europe/Podgorica": [
+      19.26667,
+      42.43333
+    ],
+    "America/Marigot": [
+      -63.08333,
+      18.06667
+    ],
+    "Indian/Antananarivo": [
+      47.51667,
+      -18.91667
+    ],
+    "Pacific/Majuro": [
+      171.2,
+      7.15
+    ],
+    "Pacific/Kwajalein": [
+      167.33333,
+      9.08333
+    ],
+    "Europe/Skopje": [
+      21.43333,
+      41.98333
+    ],
+    "Africa/Bamako": [
+      -8.0,
+      12.65
+    ],
+    "Asia/Yangon": [
+      96.16667,
+      16.78333
+    ],
+    "Asia/Ulaanbaatar": [
+      106.88333,
+      47.91667
+    ],
+    "Asia/Hovd": [
+      91.65,
+      48.01667
+    ],
+    "Asia/Macau": [
+      113.54167,
+      22.19722
+    ],
+    "Pacific/Saipan": [
+      145.75,
+      15.2
+    ],
+    "America/Martinique": [
+      -61.08333,
+      14.6
+    ],
+    "Africa/Nouakchott": [
+      -15.95,
+      18.1
+    ],
+    "America/Montserrat": [
+      -62.21667,
+      16.71667
+    ],
+    "Europe/Malta": [
+      14.51667,
+      35.9
+    ],
+    "Indian/Mauritius": [
+      57.5,
+      -20.16667
+    ],
+    "Indian/Maldives": [
+      73.5,
+      4.16667
+    ],
+    "Africa/Blantyre": [
+      35.0,
+      -15.78333
+    ],
+    "America/Mexico_City": [
+      -99.15,
+      19.4
+    ],
+    "America/Cancun": [
+      -86.76667,
+      21.08333
+    ],
+    "America/Merida": [
+      -89.61667,
+      20.96667
+    ],
+    "America/Monterrey": [
+      -100.31667,
+      25.66667
+    ],
+    "America/Matamoros": [
+      -97.5,
+      25.83333
+    ],
+    "America/Chihuahua": [
+      -106.08333,
+      28.63333
+    ],
+    "America/Ciudad_Juarez": [
+      -106.48333,
+      31.73333
+    ],
+    "America/Ojinaga": [
+      -104.41667,
+      29.56667
+    ],
+    "America/Mazatlan": [
+      -106.41667,
+      23.21667
+    ],
+    "America/Bahia_Banderas": [
+      -105.25,
+      20.8
+    ],
+    "America/Hermosillo": [
+      -110.96667,
+      29.06667
+    ],
+    "America/Tijuana": [
+      -117.01667,
+      32.53333
+    ],
+    "Asia/Kuala_Lumpur": [
+      101.7,
+      3.16667
+    ],
+    "Asia/Kuching": [
+      110.33333,
+      1.55
+    ],
+    "Africa/Maputo": [
+      32.58333,
+      -25.96667
+    ],
+    "Africa/Windhoek": [
+      17.1,
+      -22.56667
+    ],
+    "Pacific/Noumea": [
+      166.45,
+      -22.26667
+    ],
+    "Africa/Niamey": [
+      2.11667,
+      13.51667
+    ],
+    "Pacific/Norfolk": [
+      167.96667,
+      -29.05
+    ],
+    "Africa/Lagos": [
+      3.4,
+      6.45
+    ],
+    "America/Managua": [
+      -86.28333,
+      12.15
+    ],
+    "Europe/Amsterdam": [
+      4.9,
+      52.36667
+    ],
+    "Europe/Oslo": [
+      10.75,
+      59.91667
+    ],
+    "Asia/Kathmandu": [
+      85.31667,
+      27.71667
+    ],
+    "Pacific/Nauru": [
+      166.91667,
+      -0.51667
+    ],
+    "Pacific/Niue": [
+      -169.91667,
+      -19.01667
+    ],
+    "Pacific/Auckland": [
+      174.76667,
+      -36.86667
+    ],
+    "Pacific/Chatham": [
+      -176.55,
+      -43.95
+    ],
+    "Asia/Muscat": [
+      58.58333,
+      23.6
+    ],
+    "America/Panama": [
+      -79.53333,
+      8.96667
+    ],
+    "America/Lima": [
+      -77.05,
+      -12.05
+    ],
+    "Pacific/Tahiti": [
+      -149.56667,
+      -17.53333
+    ],
+    "Pacific/Marquesas": [
+      -139.5,
+      -9.0
+    ],
+    "Pacific/Gambier": [
+      -134.95,
+      -23.13333
+    ],
+    "Pacific/Port_Moresby": [
+      147.16667,
+      -9.5
+    ],
+    "Pacific/Bougainville": [
+      155.56667,
+      -6.21667
+    ],
+    "Asia/Manila": [
+      120.96778,
+      14.58667
+    ],
+    "Asia/Karachi": [
+      67.05,
+      24.86667
+    ],
+    "Europe/Warsaw": [
+      21.0,
+      52.25
+    ],
+    "America/Miquelon": [
+      -56.33333,
+      47.05
+    ],
+    "Pacific/Pitcairn": [
+      -130.08333,
+      -25.06667
+    ],
+    "America/Puerto_Rico": [
+      -66.10611,
+      18.46833
+    ],
+    "Asia/Gaza": [
+      34.46667,
+      31.5
+    ],
+    "Asia/Hebron": [
+      35.095,
+      31.53333
+    ],
+    "Europe/Lisbon": [
+      -9.13333,
+      38.71667
+    ],
+    "Atlantic/Madeira": [
+      -16.9,
+      32.63333
+    ],
+    "Atlantic/Azores": [
+      -25.66667,
+      37.73333
+    ],
+    "Pacific/Palau": [
+      134.48333,
+      7.33333
+    ],
+    "America/Asuncion": [
+      -57.66667,
+      -25.26667
+    ],
+    "Asia/Qatar": [
+      51.53333,
+      25.28333
+    ],
+    "Indian/Reunion": [
+      55.46667,
+      -20.86667
+    ],
+    "Europe/Bucharest": [
+      26.1,
+      44.43333
+    ],
+    "Europe/Belgrade": [
+      20.5,
+      44.83333
+    ],
+    "Europe/Kaliningrad": [
+      20.5,
+      54.71667
+    ],
+    "Europe/Moscow": [
+      37.61778,
+      55.75583
+    ],
+    "Europe/Simferopol": [
+      34.1,
+      44.95
+    ],
+    "Europe/Kirov": [
+      49.65,
+      58.6
+    ],
+    "Europe/Volgograd": [
+      44.41667,
+      48.73333
+    ],
+    "Europe/Astrakhan": [
+      48.05,
+      46.35
+    ],
+    "Europe/Saratov": [
+      46.03333,
+      51.56667
+    ],
+    "Europe/Ulyanovsk": [
+      48.4,
+      54.33333
+    ],
+    "Europe/Samara": [
+      50.15,
+      53.2
+    ],
+    "Asia/Yekaterinburg": [
+      60.6,
+      56.85
+    ],
+    "Asia/Omsk": [
+      73.4,
+      55.0
+    ],
+    "Asia/Novosibirsk": [
+      82.91667,
+      55.03333
+    ],
+    "Asia/Barnaul": [
+      83.75,
+      53.36667
+    ],
+    "Asia/Tomsk": [
+      84.96667,
+      56.5
+    ],
+    "Asia/Novokuznetsk": [
+      87.11667,
+      53.75
+    ],
+    "Asia/Krasnoyarsk": [
+      92.83333,
+      56.01667
+    ],
+    "Asia/Irkutsk": [
+      104.33333,
+      52.26667
+    ],
+    "Asia/Chita": [
+      113.46667,
+      52.05
+    ],
+    "Asia/Yakutsk": [
+      129.66667,
+      62.0
+    ],
+    "Asia/Khandyga": [
+      135.55389,
+      62.65639
+    ],
+    "Asia/Vladivostok": [
+      131.93333,
+      43.16667
+    ],
+    "Asia/Ust-Nera": [
+      143.22667,
+      64.56028
+    ],
+    "Asia/Magadan": [
+      150.8,
+      59.56667
+    ],
+    "Asia/Sakhalin": [
+      142.7,
+      46.96667
+    ],
+    "Asia/Srednekolymsk": [
+      153.71667,
+      67.46667
+    ],
+    "Asia/Kamchatka": [
+      158.65,
+      53.01667
+    ],
+    "Asia/Anadyr": [
+      177.48333,
+      64.75
+    ],
+    "Africa/Kigali": [
+      30.06667,
+      -1.95
+    ],
+    "Asia/Riyadh": [
+      46.71667,
+      24.63333
+    ],
+    "Pacific/Guadalcanal": [
+      160.2,
+      -9.53333
+    ],
+    "Indian/Mahe": [
+      55.46667,
+      -4.66667
+    ],
+    "Africa/Khartoum": [
+      32.53333,
+      15.6
+    ],
+    "Europe/Stockholm": [
+      18.05,
+      59.33333
+    ],
+    "Asia/Singapore": [
+      103.85,
+      1.28333
+    ],
+    "Atlantic/St_Helena": [
+      -5.7,
+      -15.91667
+    ],
+    "Europe/Ljubljana": [
+      14.51667,
+      46.05
+    ],
+    "Arctic/Longyearbyen": [
+      16.0,
+      78.0
+    ],
+    "Europe/Bratislava": [
+      17.11667,
+      48.15
+    ],
+    "Africa/Freetown": [
+      -13.25,
+      8.5
+    ],
+    "Europe/San_Marino": [
+      12.46667,
+      43.91667
+    ],
+    "Africa/Dakar": [
+      -17.43333,
+      14.66667
+    ],
+    "Africa/Mogadishu": [
+      45.36667,
+      2.06667
+    ],
+    "America/Paramaribo": [
+      -55.16667,
+      5.83333
+    ],
+    "Africa/Juba": [
+      31.61667,
+      4.85
+    ],
+    "Africa/Sao_Tome": [
+      6.73333,
+      0.33333
+    ],
+    "America/El_Salvador": [
+      -89.2,
+      13.7
+    ],
+    "America/Lower_Princes": [
+      -63.04722,
+      18.05139
+    ],
+    "Asia/Damascus": [
+      36.3,
+      33.5
+    ],
+    "Africa/Mbabane": [
+      31.1,
+      -26.3
+    ],
+    "America/Grand_Turk": [
+      -71.13333,
+      21.46667
+    ],
+    "Africa/Ndjamena": [
+      15.05,
+      12.11667
+    ],
+    "Indian/Kerguelen": [
+      70.2175,
+      -49.35278
+    ],
+    "Africa/Lome": [
+      1.21667,
+      6.13333
+    ],
+    "Asia/Bangkok": [
+      100.51667,
+      13.75
+    ],
+    "Asia/Dushanbe": [
+      68.8,
+      38.58333
+    ],
+    "Pacific/Fakaofo": [
+      -171.23333,
+      -9.36667
+    ],
+    "Asia/Dili": [
+      125.58333,
+      -8.55
+    ],
+    "Asia/Ashgabat": [
+      58.38333,
+      37.95
+    ],
+    "Africa/Tunis": [
+      10.18333,
+      36.8
+    ],
+    "Pacific/Tongatapu": [
+      -175.2,
+      -21.13333
+    ],
+    "Europe/Istanbul": [
+      28.96667,
+      41.01667
+    ],
+    "America/Port_of_Spain": [
+      -61.51667,
+      10.65
+    ],
+    "Pacific/Funafuti": [
+      179.21667,
+      -8.51667
+    ],
+    "Asia/Taipei": [
+      121.5,
+      25.05
+    ],
+    "Africa/Dar_es_Salaam": [
+      39.28333,
+      -6.8
+    ],
+    "Europe/Kyiv": [
+      30.51667,
+      50.43333
+    ],
+    "Africa/Kampala": [
+      32.41667,
+      0.31667
+    ],
+    "Pacific/Midway": [
+      -177.36667,
+      28.21667
+    ],
+    "Pacific/Wake": [
+      166.61667,
+      19.28333
+    ],
+    "America/New_York": [
+      -74.00639,
+      40.71417
+    ],
+    "America/Detroit": [
+      -83.04583,
+      42.33139
+    ],
+    "America/Kentucky/Louisville": [
+      -85.75944,
+      38.25417
+    ],
+    "America/Kentucky/Monticello": [
+      -84.84917,
+      36.82972
+    ],
+    "America/Indiana/Indianapolis": [
+      -86.15806,
+      39.76833
+    ],
+    "America/Indiana/Vincennes": [
+      -87.52861,
+      38.67722
+    ],
+    "America/Indiana/Winamac": [
+      -86.60306,
+      41.05139
+    ],
+    "America/Indiana/Marengo": [
+      -86.34472,
+      38.37556
+    ],
+    "America/Indiana/Petersburg": [
+      -87.27861,
+      38.49194
+    ],
+    "America/Indiana/Vevay": [
+      -85.06722,
+      38.74778
+    ],
+    "America/Chicago": [
+      -87.65,
+      41.85
+    ],
+    "America/Indiana/Tell_City": [
+      -86.76139,
+      37.95306
+    ],
+    "America/Indiana/Knox": [
+      -86.625,
+      41.29583
+    ],
+    "America/Menominee": [
+      -87.61417,
+      45.10778
+    ],
+    "America/North_Dakota/Center": [
+      -101.29917,
+      47.11639
+    ],
+    "America/North_Dakota/New_Salem": [
+      -101.41083,
+      46.845
+    ],
+    "America/North_Dakota/Beulah": [
+      -101.77778,
+      47.26417
+    ],
+    "America/Denver": [
+      -104.98417,
+      39.73917
+    ],
+    "America/Boise": [
+      -116.2025,
+      43.61361
+    ],
+    "America/Phoenix": [
+      -112.07333,
+      33.44833
+    ],
+    "America/Los_Angeles": [
+      -118.24278,
+      34.05222
+    ],
+    "America/Anchorage": [
+      -149.90028,
+      61.21806
+    ],
+    "America/Juneau": [
+      -134.41972,
+      58.30194
+    ],
+    "America/Sitka": [
+      -135.30194,
+      57.17639
+    ],
+    "America/Metlakatla": [
+      -131.57639,
+      55.12694
+    ],
+    "America/Yakutat": [
+      -139.72722,
+      59.54694
+    ],
+    "America/Nome": [
+      -165.40639,
+      64.50111
+    ],
+    "America/Adak": [
+      -176.65806,
+      51.88
+    ],
+    "Pacific/Honolulu": [
+      -157.85833,
+      21.30694
+    ],
+    "America/Montevideo": [
+      -56.2125,
+      -34.90917
+    ],
+    "Asia/Samarkand": [
+      66.8,
+      39.66667
+    ],
+    "Asia/Tashkent": [
+      69.3,
+      41.33333
+    ],
+    "Europe/Vatican": [
+      12.45306,
+      41.90222
+    ],
+    "America/St_Vincent": [
+      -61.23333,
+      13.15
+    ],
+    "America/Caracas": [
+      -66.93333,
+      10.5
+    ],
+    "America/Tortola": [
+      -64.61667,
+      18.45
+    ],
+    "America/St_Thomas": [
+      -64.93333,
+      18.35
+    ],
+    "Asia/Ho_Chi_Minh": [
+      106.66667,
+      10.75
+    ],
+    "Pacific/Efate": [
+      168.41667,
+      -17.66667
+    ],
+    "Pacific/Wallis": [
+      -176.16667,
+      -13.3
+    ],
+    "Pacific/Apia": [
+      -171.73333,
+      -13.83333
+    ],
+    "Asia/Aden": [
+      45.2,
+      12.75
+    ],
+    "Indian/Mayotte": [
+      45.23333,
+      -12.78333
+    ],
+    "Africa/Johannesburg": [
+      28.0,
+      -26.25
+    ],
+    "Africa/Lusaka": [
+      28.28333,
+      -15.41667
+    ],
+    "Africa/Harare": [
+      31.05,
+      -17.83333
+    ],
+    "America/Buenos_Aires": [
+      -58.45,
+      -34.6
+    ],
+    "America/Catamarca": [
+      -65.78333,
+      -28.46667
+    ],
+    "America/Cordoba": [
+      -64.18333,
+      -31.4
+    ],
+    "America/Godthab": [
+      -51.73333,
+      64.18333
+    ],
+    "America/Indianapolis": [
+      -86.15806,
+      39.76833
+    ],
+    "America/Jujuy": [
+      -65.3,
+      -24.18333
+    ],
+    "America/Knox_IN": [
+      -86.625,
+      41.29583
+    ],
+    "America/Louisville": [
+      -85.75944,
+      38.25417
+    ],
+    "America/Mendoza": [
+      -68.81667,
+      -32.88333
+    ],
+    "America/Virgin": [
+      -64.93333,
+      18.35
+    ],
+    "Asia/Ashkhabad": [
+      58.38333,
+      37.95
+    ],
+    "Asia/Calcutta": [
+      88.36667,
+      22.53333
+    ],
+    "Asia/Chungking": [
+      106.58333,
+      29.56667
+    ],
+    "Asia/Dacca": [
+      90.41667,
+      23.71667
+    ],
+    "Asia/Istanbul": [
+      28.96667,
+      41.01667
+    ],
+    "Asia/Katmandu": [
+      85.31667,
+      27.71667
+    ],
+    "Asia/Macao": [
+      113.54167,
+      22.19722
+    ],
+    "Asia/Rangoon": [
+      96.16667,
+      16.78333
+    ],
+    "Asia/Saigon": [
+      106.66667,
+      10.75
+    ],
+    "Asia/Thimbu": [
+      89.65,
+      27.46667
+    ],
+    "Asia/Ujung_Pandang": [
+      119.4,
+      -5.11667
+    ],
+    "Asia/Ulan_Bator": [
+      106.88333,
+      47.91667
+    ],
+    "Atlantic/Faeroe": [
+      -6.76667,
+      62.01667
+    ],
+    "Australia/LHI": [
+      159.08333,
+      -31.55
+    ],
+    "Australia/NSW": [
+      151.21667,
+      -33.86667
+    ],
+    "Australia/North": [
+      130.83333,
+      -12.46667
+    ],
+    "Australia/Queensland": [
+      153.03333,
+      -27.46667
+    ],
+    "Australia/South": [
+      138.58333,
+      -34.91667
+    ],
+    "Australia/Tasmania": [
+      147.31667,
+      -42.88333
+    ],
+    "Australia/Victoria": [
+      144.96667,
+      -37.81667
+    ],
+    "Australia/West": [
+      115.85,
+      -31.95
+    ],
+    "Australia/Yancowinna": [
+      141.45,
+      -31.95
+    ],
+    "Brazil/Acre": [
+      -67.8,
+      -9.96667
+    ],
+    "Brazil/DeNoronha": [
+      -32.41667,
+      -3.85
+    ],
+    "Brazil/East": [
+      -46.61667,
+      -23.53333
+    ],
+    "Brazil/West": [
+      -60.01667,
+      -3.13333
+    ],
+    "Canada/Atlantic": [
+      -63.6,
+      44.65
+    ],
+    "Canada/Central": [
+      -97.15,
+      49.88333
+    ],
+    "Canada/Eastern": [
+      -79.38333,
+      43.65
+    ],
+    "Canada/Mountain": [
+      -113.46667,
+      53.55
+    ],
+    "Canada/Newfoundland": [
+      -52.71667,
+      47.56667
+    ],
+    "Canada/Pacific": [
+      -123.11667,
+      49.26667
+    ],
+    "Canada/Saskatchewan": [
+      -104.65,
+      50.4
+    ],
+    "Canada/Yukon": [
+      -135.05,
+      60.71667
+    ],
+    "Chile/Continental": [
+      -70.66667,
+      -33.45
+    ],
+    "Chile/EasterIsland": [
+      -109.43333,
+      -27.15
+    ],
+    "Cuba": [
+      -82.36667,
+      23.13333
+    ],
+    "Egypt": [
+      31.25,
+      30.05
+    ],
+    "Eire": [
+      -6.25,
+      53.33333
+    ],
+    "Europe/Kiev": [
+      30.51667,
+      50.43333
+    ],
+    "Europe/Nicosia": [
+      33.36667,
+      35.16667
+    ],
+    "GB": [
+      -0.12528,
+      51.50833
+    ],
+    "GB-Eire": [
+      -0.12528,
+      51.50833
+    ],
+    "Hongkong": [
+      114.15,
+      22.28333
+    ],
+    "Iceland": [
+      -21.85,
+      64.15
+    ],
+    "Iran": [
+      51.43333,
+      35.66667
+    ],
+    "Israel": [
+      35.22389,
+      31.78056
+    ],
+    "Jamaica": [
+      -76.79333,
+      17.96806
+    ],
+    "Japan": [
+      139.74472,
+      35.65444
+    ],
+    "Kwajalein": [
+      167.33333,
+      9.08333
+    ],
+    "Libya": [
+      13.18333,
+      32.9
+    ],
+    "Mexico/BajaNorte": [
+      -117.01667,
+      32.53333
+    ],
+    "Mexico/BajaSur": [
+      -106.41667,
+      23.21667
+    ],
+    "Mexico/General": [
+      -99.15,
+      19.4
+    ],
+    "NZ": [
+      174.76667,
+      -36.86667
+    ],
+    "NZ-CHAT": [
+      -176.55,
+      -43.95
+    ],
+    "Navajo": [
+      -108.68639,
+      36.78556
+    ],
+    "PRC": [
+      121.46667,
+      31.23333
+    ],
+    "Pacific/Samoa": [
+      -170.7,
+      -14.26667
+    ],
+    "Poland": [
+      21.0,
+      52.25
+    ],
+    "Portugal": [
+      -9.13333,
+      38.71667
+    ],
+    "ROC": [
+      121.5,
+      25.05
+    ],
+    "ROK": [
+      126.96667,
+      37.55
+    ],
+    "Singapore": [
+      103.85,
+      1.28333
+    ],
+    "Turkey": [
+      28.96667,
+      41.01667
+    ],
+    "US/Alaska": [
+      -149.90028,
+      61.21806
+    ],
+    "US/Aleutian": [
+      -176.65806,
+      51.88
+    ],
+    "US/Arizona": [
+      -112.07333,
+      33.44833
+    ],
+    "US/Central": [
+      -87.65,
+      41.85
+    ],
+    "US/East-Indiana": [
+      -86.15806,
+      39.76833
+    ],
+    "US/Eastern": [
+      -74.00639,
+      40.71417
+    ],
+    "US/Hawaii": [
+      -157.85833,
+      21.30694
+    ],
+    "US/Indiana-Starke": [
+      -86.625,
+      41.29583
+    ],
+    "US/Michigan": [
+      -83.04583,
+      42.33139
+    ],
+    "US/Mountain": [
+      -104.98417,
+      39.73917
+    ],
+    "US/Pacific": [
+      -118.24278,
+      34.05222
+    ],
+    "US/Samoa": [
+      -170.7,
+      -14.26667
+    ],
+    "W-SU": [
+      37.61778,
+      55.75583
+    ]
+  },
+  "calendar_defaults": {
+    "Asia/Harbin": "CHINA_PUBLIC_2026",
+    "Asia/Chongqing": "CHINA_PUBLIC_2026",
+    "Asia/Kashgar": "CHINA_PUBLIC_2026",
+    "America/Shiprock": "US_FEDERAL_2026",
+    "Asia/Shanghai": "CHINA_PUBLIC_2026",
+    "Asia/Urumqi": "CHINA_PUBLIC_2026",
+    "America/New_York": "US_FEDERAL_2026",
+    "America/Detroit": "US_FEDERAL_2026",
+    "America/Kentucky/Louisville": "US_FEDERAL_2026",
+    "America/Kentucky/Monticello": "US_FEDERAL_2026",
+    "America/Indiana/Indianapolis": "US_FEDERAL_2026",
+    "America/Indiana/Vincennes": "US_FEDERAL_2026",
+    "America/Indiana/Winamac": "US_FEDERAL_2026",
+    "America/Indiana/Marengo": "US_FEDERAL_2026",
+    "America/Indiana/Petersburg": "US_FEDERAL_2026",
+    "America/Indiana/Vevay": "US_FEDERAL_2026",
+    "America/Chicago": "US_FEDERAL_2026",
+    "America/Indiana/Tell_City": "US_FEDERAL_2026",
+    "America/Indiana/Knox": "US_FEDERAL_2026",
+    "America/Menominee": "US_FEDERAL_2026",
+    "America/North_Dakota/Center": "US_FEDERAL_2026",
+    "America/North_Dakota/New_Salem": "US_FEDERAL_2026",
+    "America/North_Dakota/Beulah": "US_FEDERAL_2026",
+    "America/Denver": "US_FEDERAL_2026",
+    "America/Boise": "US_FEDERAL_2026",
+    "America/Phoenix": "US_FEDERAL_2026",
+    "America/Los_Angeles": "US_FEDERAL_2026",
+    "America/Anchorage": "US_FEDERAL_2026",
+    "America/Juneau": "US_FEDERAL_2026",
+    "America/Sitka": "US_FEDERAL_2026",
+    "America/Metlakatla": "US_FEDERAL_2026",
+    "America/Yakutat": "US_FEDERAL_2026",
+    "America/Nome": "US_FEDERAL_2026",
+    "America/Adak": "US_FEDERAL_2026",
+    "Pacific/Honolulu": "US_FEDERAL_2026",
+    "America/Atka": "US_FEDERAL_2026",
+    "America/Fort_Wayne": "US_FEDERAL_2026",
+    "America/Indianapolis": "US_FEDERAL_2026",
+    "America/Knox_IN": "US_FEDERAL_2026",
+    "America/Louisville": "US_FEDERAL_2026",
+    "Asia/Chungking": "CHINA_PUBLIC_2026",
+    "Navajo": "US_FEDERAL_2026",
+    "PRC": "CHINA_PUBLIC_2026",
+    "US/Alaska": "US_FEDERAL_2026",
+    "US/Aleutian": "US_FEDERAL_2026",
+    "US/Arizona": "US_FEDERAL_2026",
+    "US/Central": "US_FEDERAL_2026",
+    "US/East-Indiana": "US_FEDERAL_2026",
+    "US/Eastern": "US_FEDERAL_2026",
+    "US/Hawaii": "US_FEDERAL_2026",
+    "US/Indiana-Starke": "US_FEDERAL_2026",
+    "US/Michigan": "US_FEDERAL_2026",
+    "US/Mountain": "US_FEDERAL_2026",
+    "US/Pacific": "US_FEDERAL_2026"
+  },
+  "timezones": [
+    "Africa/Abidjan",
+    "Africa/Accra",
+    "Africa/Addis_Ababa",
+    "Africa/Algiers",
+    "Africa/Asmara",
+    "Africa/Asmera",
+    "Africa/Bamako",
+    "Africa/Bangui",
+    "Africa/Banjul",
+    "Africa/Bissau",
+    "Africa/Blantyre",
+    "Africa/Brazzaville",
+    "Africa/Bujumbura",
+    "Africa/Cairo",
+    "Africa/Casablanca",
+    "Africa/Ceuta",
+    "Africa/Conakry",
+    "Africa/Dakar",
+    "Africa/Dar_es_Salaam",
+    "Africa/Djibouti",
+    "Africa/Douala",
+    "Africa/El_Aaiun",
+    "Africa/Freetown",
+    "Africa/Gaborone",
+    "Africa/Harare",
+    "Africa/Johannesburg",
+    "Africa/Juba",
+    "Africa/Kampala",
+    "Africa/Khartoum",
+    "Africa/Kigali",
+    "Africa/Kinshasa",
+    "Africa/Lagos",
+    "Africa/Libreville",
+    "Africa/Lome",
+    "Africa/Luanda",
+    "Africa/Lubumbashi",
+    "Africa/Lusaka",
+    "Africa/Malabo",
+    "Africa/Maputo",
+    "Africa/Maseru",
+    "Africa/Mbabane",
+    "Africa/Mogadishu",
+    "Africa/Monrovia",
+    "Africa/Nairobi",
+    "Africa/Ndjamena",
+    "Africa/Niamey",
+    "Africa/Nouakchott",
+    "Africa/Ouagadougou",
+    "Africa/Porto-Novo",
+    "Africa/Sao_Tome",
+    "Africa/Timbuktu",
+    "Africa/Tripoli",
+    "Africa/Tunis",
+    "Africa/Windhoek",
+    "America/Adak",
+    "America/Anchorage",
+    "America/Anguilla",
+    "America/Antigua",
+    "America/Araguaina",
+    "America/Argentina/Buenos_Aires",
+    "America/Argentina/Catamarca",
+    "America/Argentina/ComodRivadavia",
+    "America/Argentina/Cordoba",
+    "America/Argentina/Jujuy",
+    "America/Argentina/La_Rioja",
+    "America/Argentina/Mendoza",
+    "America/Argentina/Rio_Gallegos",
+    "America/Argentina/Salta",
+    "America/Argentina/San_Juan",
+    "America/Argentina/San_Luis",
+    "America/Argentina/Tucuman",
+    "America/Argentina/Ushuaia",
+    "America/Aruba",
+    "America/Asuncion",
+    "America/Atikokan",
+    "America/Atka",
+    "America/Bahia",
+    "America/Bahia_Banderas",
+    "America/Barbados",
+    "America/Belem",
+    "America/Belize",
+    "America/Blanc-Sablon",
+    "America/Boa_Vista",
+    "America/Bogota",
+    "America/Boise",
+    "America/Buenos_Aires",
+    "America/Cambridge_Bay",
+    "America/Campo_Grande",
+    "America/Cancun",
+    "America/Caracas",
+    "America/Catamarca",
+    "America/Cayenne",
+    "America/Cayman",
+    "America/Chicago",
+    "America/Chihuahua",
+    "America/Ciudad_Juarez",
+    "America/Coral_Harbour",
+    "America/Cordoba",
+    "America/Costa_Rica",
+    "America/Coyhaique",
+    "America/Creston",
+    "America/Cuiaba",
+    "America/Curacao",
+    "America/Danmarkshavn",
+    "America/Dawson",
+    "America/Dawson_Creek",
+    "America/Denver",
+    "America/Detroit",
+    "America/Dominica",
+    "America/Edmonton",
+    "America/Eirunepe",
+    "America/El_Salvador",
+    "America/Ensenada",
+    "America/Fort_Nelson",
+    "America/Fort_Wayne",
+    "America/Fortaleza",
+    "America/Glace_Bay",
+    "America/Godthab",
+    "America/Goose_Bay",
+    "America/Grand_Turk",
+    "America/Grenada",
+    "America/Guadeloupe",
+    "America/Guatemala",
+    "America/Guayaquil",
+    "America/Guyana",
+    "America/Halifax",
+    "America/Havana",
+    "America/Hermosillo",
+    "America/Indiana/Indianapolis",
+    "America/Indiana/Knox",
+    "America/Indiana/Marengo",
+    "America/Indiana/Petersburg",
+    "America/Indiana/Tell_City",
+    "America/Indiana/Vevay",
+    "America/Indiana/Vincennes",
+    "America/Indiana/Winamac",
+    "America/Indianapolis",
+    "America/Inuvik",
+    "America/Iqaluit",
+    "America/Jamaica",
+    "America/Jujuy",
+    "America/Juneau",
+    "America/Kentucky/Louisville",
+    "America/Kentucky/Monticello",
+    "America/Knox_IN",
+    "America/Kralendijk",
+    "America/La_Paz",
+    "America/Lima",
+    "America/Los_Angeles",
+    "America/Louisville",
+    "America/Lower_Princes",
+    "America/Maceio",
+    "America/Managua",
+    "America/Manaus",
+    "America/Marigot",
+    "America/Martinique",
+    "America/Matamoros",
+    "America/Mazatlan",
+    "America/Mendoza",
+    "America/Menominee",
+    "America/Merida",
+    "America/Metlakatla",
+    "America/Mexico_City",
+    "America/Miquelon",
+    "America/Moncton",
+    "America/Monterrey",
+    "America/Montevideo",
+    "America/Montreal",
+    "America/Montserrat",
+    "America/Nassau",
+    "America/New_York",
+    "America/Nipigon",
+    "America/Nome",
+    "America/Noronha",
+    "America/North_Dakota/Beulah",
+    "America/North_Dakota/Center",
+    "America/North_Dakota/New_Salem",
+    "America/Nuuk",
+    "America/Ojinaga",
+    "America/Panama",
+    "America/Pangnirtung",
+    "America/Paramaribo",
+    "America/Phoenix",
+    "America/Port-au-Prince",
+    "America/Port_of_Spain",
+    "America/Porto_Acre",
+    "America/Porto_Velho",
+    "America/Puerto_Rico",
+    "America/Punta_Arenas",
+    "America/Rainy_River",
+    "America/Rankin_Inlet",
+    "America/Recife",
+    "America/Regina",
+    "America/Resolute",
+    "America/Rio_Branco",
+    "America/Rosario",
+    "America/Santa_Isabel",
+    "America/Santarem",
+    "America/Santiago",
+    "America/Santo_Domingo",
+    "America/Sao_Paulo",
+    "America/Scoresbysund",
+    "America/Shiprock",
+    "America/Sitka",
+    "America/St_Barthelemy",
+    "America/St_Johns",
+    "America/St_Kitts",
+    "America/St_Lucia",
+    "America/St_Thomas",
+    "America/St_Vincent",
+    "America/Swift_Current",
+    "America/Tegucigalpa",
+    "America/Thule",
+    "America/Thunder_Bay",
+    "America/Tijuana",
+    "America/Toronto",
+    "America/Tortola",
+    "America/Vancouver",
+    "America/Virgin",
+    "America/Whitehorse",
+    "America/Winnipeg",
+    "America/Yakutat",
+    "America/Yellowknife",
+    "Antarctica/Casey",
+    "Antarctica/Davis",
+    "Antarctica/DumontDUrville",
+    "Antarctica/Macquarie",
+    "Antarctica/Mawson",
+    "Antarctica/McMurdo",
+    "Antarctica/Palmer",
+    "Antarctica/Rothera",
+    "Antarctica/South_Pole",
+    "Antarctica/Syowa",
+    "Antarctica/Troll",
+    "Antarctica/Vostok",
+    "Arctic/Longyearbyen",
+    "Asia/Aden",
+    "Asia/Almaty",
+    "Asia/Amman",
+    "Asia/Anadyr",
+    "Asia/Aqtau",
+    "Asia/Aqtobe",
+    "Asia/Ashgabat",
+    "Asia/Ashkhabad",
+    "Asia/Atyrau",
+    "Asia/Baghdad",
+    "Asia/Bahrain",
+    "Asia/Baku",
+    "Asia/Bangkok",
+    "Asia/Barnaul",
+    "Asia/Beirut",
+    "Asia/Bishkek",
+    "Asia/Brunei",
+    "Asia/Calcutta",
+    "Asia/Chita",
+    "Asia/Choibalsan",
+    "Asia/Chongqing",
+    "Asia/Chungking",
+    "Asia/Colombo",
+    "Asia/Dacca",
+    "Asia/Damascus",
+    "Asia/Dhaka",
+    "Asia/Dili",
+    "Asia/Dubai",
+    "Asia/Dushanbe",
+    "Asia/Famagusta",
+    "Asia/Gaza",
+    "Asia/Harbin",
+    "Asia/Hebron",
+    "Asia/Ho_Chi_Minh",
+    "Asia/Hong_Kong",
+    "Asia/Hovd",
+    "Asia/Irkutsk",
+    "Asia/Istanbul",
+    "Asia/Jakarta",
+    "Asia/Jayapura",
+    "Asia/Jerusalem",
+    "Asia/Kabul",
+    "Asia/Kamchatka",
+    "Asia/Karachi",
+    "Asia/Kashgar",
+    "Asia/Kathmandu",
+    "Asia/Katmandu",
+    "Asia/Khandyga",
+    "Asia/Kolkata",
+    "Asia/Krasnoyarsk",
+    "Asia/Kuala_Lumpur",
+    "Asia/Kuching",
+    "Asia/Kuwait",
+    "Asia/Macao",
+    "Asia/Macau",
+    "Asia/Magadan",
+    "Asia/Makassar",
+    "Asia/Manila",
+    "Asia/Muscat",
+    "Asia/Nicosia",
+    "Asia/Novokuznetsk",
+    "Asia/Novosibirsk",
+    "Asia/Omsk",
+    "Asia/Oral",
+    "Asia/Phnom_Penh",
+    "Asia/Pontianak",
+    "Asia/Pyongyang",
+    "Asia/Qatar",
+    "Asia/Qostanay",
+    "Asia/Qyzylorda",
+    "Asia/Rangoon",
+    "Asia/Riyadh",
+    "Asia/Saigon",
+    "Asia/Sakhalin",
+    "Asia/Samarkand",
+    "Asia/Seoul",
+    "Asia/Shanghai",
+    "Asia/Singapore",
+    "Asia/Srednekolymsk",
+    "Asia/Taipei",
+    "Asia/Tashkent",
+    "Asia/Tbilisi",
+    "Asia/Tehran",
+    "Asia/Tel_Aviv",
+    "Asia/Thimbu",
+    "Asia/Thimphu",
+    "Asia/Tokyo",
+    "Asia/Tomsk",
+    "Asia/Ujung_Pandang",
+    "Asia/Ulaanbaatar",
+    "Asia/Ulan_Bator",
+    "Asia/Urumqi",
+    "Asia/Ust-Nera",
+    "Asia/Vientiane",
+    "Asia/Vladivostok",
+    "Asia/Yakutsk",
+    "Asia/Yangon",
+    "Asia/Yekaterinburg",
+    "Asia/Yerevan",
+    "Atlantic/Azores",
+    "Atlantic/Bermuda",
+    "Atlantic/Canary",
+    "Atlantic/Cape_Verde",
+    "Atlantic/Faeroe",
+    "Atlantic/Faroe",
+    "Atlantic/Jan_Mayen",
+    "Atlantic/Madeira",
+    "Atlantic/Reykjavik",
+    "Atlantic/South_Georgia",
+    "Atlantic/St_Helena",
+    "Atlantic/Stanley",
+    "Australia/ACT",
+    "Australia/Adelaide",
+    "Australia/Brisbane",
+    "Australia/Broken_Hill",
+    "Australia/Canberra",
+    "Australia/Currie",
+    "Australia/Darwin",
+    "Australia/Eucla",
+    "Australia/Hobart",
+    "Australia/LHI",
+    "Australia/Lindeman",
+    "Australia/Lord_Howe",
+    "Australia/Melbourne",
+    "Australia/NSW",
+    "Australia/North",
+    "Australia/Perth",
+    "Australia/Queensland",
+    "Australia/South",
+    "Australia/Sydney",
+    "Australia/Tasmania",
+    "Australia/Victoria",
+    "Australia/West",
+    "Australia/Yancowinna",
+    "Brazil/Acre",
+    "Brazil/DeNoronha",
+    "Brazil/East",
+    "Brazil/West",
+    "CET",
+    "CST6CDT",
+    "Canada/Atlantic",
+    "Canada/Central",
+    "Canada/Eastern",
+    "Canada/Mountain",
+    "Canada/Newfoundland",
+    "Canada/Pacific",
+    "Canada/Saskatchewan",
+    "Canada/Yukon",
+    "Chile/Continental",
+    "Chile/EasterIsland",
+    "Cuba",
+    "EET",
+    "EST",
+    "EST5EDT",
+    "Egypt",
+    "Eire",
+    "Etc/GMT",
+    "Etc/GMT+0",
+    "Etc/GMT+1",
+    "Etc/GMT+10",
+    "Etc/GMT+11",
+    "Etc/GMT+12",
+    "Etc/GMT+2",
+    "Etc/GMT+3",
+    "Etc/GMT+4",
+    "Etc/GMT+5",
+    "Etc/GMT+6",
+    "Etc/GMT+7",
+    "Etc/GMT+8",
+    "Etc/GMT+9",
+    "Etc/GMT-0",
+    "Etc/GMT-1",
+    "Etc/GMT-10",
+    "Etc/GMT-11",
+    "Etc/GMT-12",
+    "Etc/GMT-13",
+    "Etc/GMT-14",
+    "Etc/GMT-2",
+    "Etc/GMT-3",
+    "Etc/GMT-4",
+    "Etc/GMT-5",
+    "Etc/GMT-6",
+    "Etc/GMT-7",
+    "Etc/GMT-8",
+    "Etc/GMT-9",
+    "Etc/GMT0",
+    "Etc/Greenwich",
+    "Etc/UCT",
+    "Etc/UTC",
+    "Etc/Universal",
+    "Etc/Zulu",
+    "Europe/Amsterdam",
+    "Europe/Andorra",
+    "Europe/Astrakhan",
+    "Europe/Athens",
+    "Europe/Belfast",
+    "Europe/Belgrade",
+    "Europe/Berlin",
+    "Europe/Bratislava",
+    "Europe/Brussels",
+    "Europe/Bucharest",
+    "Europe/Budapest",
+    "Europe/Busingen",
+    "Europe/Chisinau",
+    "Europe/Copenhagen",
+    "Europe/Dublin",
+    "Europe/Gibraltar",
+    "Europe/Guernsey",
+    "Europe/Helsinki",
+    "Europe/Isle_of_Man",
+    "Europe/Istanbul",
+    "Europe/Jersey",
+    "Europe/Kaliningrad",
+    "Europe/Kiev",
+    "Europe/Kirov",
+    "Europe/Kyiv",
+    "Europe/Lisbon",
+    "Europe/Ljubljana",
+    "Europe/London",
+    "Europe/Luxembourg",
+    "Europe/Madrid",
+    "Europe/Malta",
+    "Europe/Mariehamn",
+    "Europe/Minsk",
+    "Europe/Monaco",
+    "Europe/Moscow",
+    "Europe/Nicosia",
+    "Europe/Oslo",
+    "Europe/Paris",
+    "Europe/Podgorica",
+    "Europe/Prague",
+    "Europe/Riga",
+    "Europe/Rome",
+    "Europe/Samara",
+    "Europe/San_Marino",
+    "Europe/Sarajevo",
+    "Europe/Saratov",
+    "Europe/Simferopol",
+    "Europe/Skopje",
+    "Europe/Sofia",
+    "Europe/Stockholm",
+    "Europe/Tallinn",
+    "Europe/Tirane",
+    "Europe/Tiraspol",
+    "Europe/Ulyanovsk",
+    "Europe/Uzhgorod",
+    "Europe/Vaduz",
+    "Europe/Vatican",
+    "Europe/Vienna",
+    "Europe/Vilnius",
+    "Europe/Volgograd",
+    "Europe/Warsaw",
+    "Europe/Zagreb",
+    "Europe/Zaporozhye",
+    "Europe/Zurich",
+    "Factory",
+    "GB",
+    "GB-Eire",
+    "GMT",
+    "GMT+0",
+    "GMT-0",
+    "GMT0",
+    "Greenwich",
+    "HST",
+    "Hongkong",
+    "Iceland",
+    "Indian/Antananarivo",
+    "Indian/Chagos",
+    "Indian/Christmas",
+    "Indian/Cocos",
+    "Indian/Comoro",
+    "Indian/Kerguelen",
+    "Indian/Mahe",
+    "Indian/Maldives",
+    "Indian/Mauritius",
+    "Indian/Mayotte",
+    "Indian/Reunion",
+    "Iran",
+    "Israel",
+    "Jamaica",
+    "Japan",
+    "Kwajalein",
+    "Libya",
+    "MET",
+    "MST",
+    "MST7MDT",
+    "Mexico/BajaNorte",
+    "Mexico/BajaSur",
+    "Mexico/General",
+    "NZ",
+    "NZ-CHAT",
+    "Navajo",
+    "PRC",
+    "PST8PDT",
+    "Pacific/Apia",
+    "Pacific/Auckland",
+    "Pacific/Bougainville",
+    "Pacific/Chatham",
+    "Pacific/Chuuk",
+    "Pacific/Easter",
+    "Pacific/Efate",
+    "Pacific/Enderbury",
+    "Pacific/Fakaofo",
+    "Pacific/Fiji",
+    "Pacific/Funafuti",
+    "Pacific/Galapagos",
+    "Pacific/Gambier",
+    "Pacific/Guadalcanal",
+    "Pacific/Guam",
+    "Pacific/Honolulu",
+    "Pacific/Johnston",
+    "Pacific/Kanton",
+    "Pacific/Kiritimati",
+    "Pacific/Kosrae",
+    "Pacific/Kwajalein",
+    "Pacific/Majuro",
+    "Pacific/Marquesas",
+    "Pacific/Midway",
+    "Pacific/Nauru",
+    "Pacific/Niue",
+    "Pacific/Norfolk",
+    "Pacific/Noumea",
+    "Pacific/Pago_Pago",
+    "Pacific/Palau",
+    "Pacific/Pitcairn",
+    "Pacific/Pohnpei",
+    "Pacific/Ponape",
+    "Pacific/Port_Moresby",
+    "Pacific/Rarotonga",
+    "Pacific/Saipan",
+    "Pacific/Samoa",
+    "Pacific/Tahiti",
+    "Pacific/Tarawa",
+    "Pacific/Tongatapu",
+    "Pacific/Truk",
+    "Pacific/Wake",
+    "Pacific/Wallis",
+    "Pacific/Yap",
+    "Poland",
+    "Portugal",
+    "ROC",
+    "ROK",
+    "Singapore",
+    "Turkey",
+    "UCT",
+    "US/Alaska",
+    "US/Aleutian",
+    "US/Arizona",
+    "US/Central",
+    "US/East-Indiana",
+    "US/Eastern",
+    "US/Hawaii",
+    "US/Indiana-Starke",
+    "US/Michigan",
+    "US/Mountain",
+    "US/Pacific",
+    "US/Samoa",
+    "UTC",
+    "Universal",
+    "W-SU",
+    "WET",
+    "Zulu"
+  ]
+}

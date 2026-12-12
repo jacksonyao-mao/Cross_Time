@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#f7f8f4">
+    <title>CrossTime · Writing desk</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./assets/icons.css">
+    <link rel="stylesheet" href="./workspace.css">
+    <link rel="stylesheet" href="./reply.css">
+    <link rel="stylesheet" href="./desk.css">
+    <script defer src="./history-ui.js"></script>
+    <script defer src="./sender-profile.js"></script>
+    <script defer src="./desk.js"></script>
+  </head>
+  <body>
+    <aside id="side">
+      <a class="brand" href="#compose"
+        ><span class="brandmark"><i class="i i-plane-tilt"></i></span>CrossTime</a
+      >
+      <div class="side-label">WORKSPACE</div>
+      <nav>
+        <button id="nav-compose" class="nav active"><i class="i i-edit"></i>Writing desk</button>
+        <button id="nav-contacts" class="nav"><i class="i i-address-book"></i>Contacts</button>
+        <button id="nav-profile" class="nav"><i class="i i-user-edit"></i>My profile</button>
+      </nav>
+      <div class="side-label people-head">QUICK CONTACTS</div>
+      <div id="people"></div>
+      <div class="side-bottom">
+        <button class="nav" id="settings"><i class="i i-settings"></i>Settings</button>
+        <div class="workspace-id">
+          <span class="id-icon"><i class="i i-book-2"></i></span>
+          <div><strong>WOC 224</strong><small>Guest workspace</small></div>
+        </div>
+      </div>
+    </aside>
+    <button id="scrim" aria-label="Close navigation" hidden></button>
+    <div id="shell">
+      <header class="top">
+        <div class="crumb">
+          <button id="hamburger" class="icon-btn" aria-label="Open navigation">
+            <i class="i i-menu"></i>
+          </button>
+          <i class="i i-layout-sidebar desktop-icon"></i><span>Workspace</span><span class="slash">/</span
+          ><b id="crumb">Writing desk</b>
+        </div>
+        <div class="top-tools">
+          <button id="open-live-demo" class="examples-button" type="button">Live demo</button>
+          <button id="open-examples" class="examples-button" type="button" aria-haspopup="dialog">
+            <i class="i i-book-2" aria-hidden="true"></i>Examples
+          </button>
+          <button class="mode-pill" id="status-pill">
+            <span class="dot"></span><span id="mode-label">DeepSeek</span>
+          </button>
+        </div>
+      </header>
+      <main>
+        <section id="view-compose">
+          <div class="headline">
+            <div>
+              <h1 id="workspace-title">Writing desk</h1>
+              <p id="workspace-description">Draft an email with your recipient’s context in view.</p>
+            </div>
+            <div class="workspace-actions">
+              <button id="new-message" class="button quiet"><i class="i i-plus"></i>New message</button>
+            </div>
+          </div>
+          <section id="demo-guide" class="panel" hidden aria-labelledby="demo-title">
+            <div class="demo-heading"><div><small>Presentation example</small><h2 id="demo-title"></h2></div>
+            <button id="exit-demo" class="text-btn" type="button">Exit demo</button></div>
+            <p id="demo-instructions"></p>
+            <div id="demo-steps"><button class="button quiet" data-example="reply">1 · English reply</button>
+              <button class="button quiet" data-example="followup">2 · Chinese follow-up</button></div>
+          </section>
+          <div class="desk">
+            <div class="compose-column">
+              <section class="panel editor">
+                <div class="panel-head">
+                  <h2><i class="i i-feather"></i><span id="editor-title">Message brief</span></h2>
+                  <div class="switch" aria-label="Message type">
+                    <button id="kind-email" aria-pressed="true"><i class="i i-mail"></i>Email</button
+                    ><button id="kind-reply" aria-pressed="false"><i class="i i-mailbox"></i>Reply</button
+                    ><button id="kind-meeting" aria-pressed="false">
+                      <i class="i i-calendar-event"></i>Meeting
+                    </button>
+                  </div>
+                </div>
+                <div class="to-row">
+                  <span>To</span
+                  ><button id="choose-person" class="recipient-pill">
+                    <span id="mini-avatar" class="avatar">…</span><b id="to-name">Choose contact</b
+                    ><i class="i i-chevron-down"></i></button
+                  ><span id="to-role"></span>
+                  <button id="from-profile" class="text-btn" title="Edit your sender profile">
+                    Set up my profile
+                  </button>
+                </div>
+                <div id="brief-pane">
+                  <div id="reply-inputs" hidden>
+                    <label for="incoming-email">Incoming email</label>
+                    <textarea id="incoming-email" maxlength="12000" rows="4" placeholder="Paste an anonymized message you received"></textarea>
+                    <small>Reviewing or drafting a reply saves this message to the selected contact’s history.</small>
+                    <label class="checkline"><input type="checkbox" id="reply-meeting"> Include a proposed meeting</label>
+                  </div>
+                  <div class="subject-line"><label for="subject">Subject</label>
+                    <input id="subject" maxlength="300" placeholder="Conversation topic (optional)">
+                  </div>
+                  <div class="brief-content">
+                    <label for="request" id="request-label">What would you like to say?</label>
+                    <textarea
+                      id="request"
+                      maxlength="12000"
+                      placeholder="Ask for feedback, follow up on a paper, or suggest a meeting time…"
+                    ></textarea>
+                    <div class="word-count" id="word-count"></div>
+                  </div>
+                  <label id="delivery-planning" class="field">Check delivery time
+                    <select id="delivery-timing">
+                      <option value="now">If sent now</option>
+                      <option value="planned">Choose a planned time</option>
+                    </select>
+                  </label>
+                  <div id="schedule" hidden>
+                    <div class="schedule-label">
+                      <i class="i i-calendar-time"></i> <span id="schedule-purpose">Proposed meeting</span> <small>in your time zone</small>
+                    </div>
+                    <div class="schedule-grid">
+                      <label>Date<input type="date" id="day" /></label
+                      ><label>Start time<input type="time" id="time" /></label>
+                      <label id="duration-field"
+                        >Minutes<input type="number" min="5" max="480" id="duration" value="30"
+                      /></label>
+                    </div>
+                    <small id="delivery-help" hidden>Schedule the message in your email app to send at this time.</small>
+                    <div class="zone-options">
+                      <label class="field">Sender time zone<input id="sender-zone" list="zones" autocomplete="off" required></label>
+                      <details><summary>Daylight-saving options</summary>
+                        <label class="field">When a time occurs twice<select id="dst-fold">
+                          <option value="auto">Ask me</option><option value="earlier">Earlier occurrence</option><option value="later">Later occurrence</option>
+                        </select></label>
+                      </details>
+                    </div>
+                  </div>
+                  <div class="writing-options">
+                    <label class="field">Email type<select id="scenario">
+                      <option value="auto">Auto-detect</option><option value="academic">Academic</option>
+                      <option value="professional">Professional</option><option value="personal">Everyday / personal</option><option value="other">Other</option>
+                    </select></label>
+                    <label class="field">Write in<select id="output-language">
+                      <option>Match input</option><option>English</option><option>Simplified Chinese</option>
+                      <option>Traditional Chinese</option><option>Spanish</option><option>French</option>
+                      <option>German</option><option>Japanese</option><option>Korean</option><option>Portuguese</option>
+                    </select></label>
+                    <label class="field">Style<select id="style">
+                      <option value="balanced">Balanced</option><option value="formal">Formal</option><option value="concise">Concise</option>
+                    </select></label>
+                  </div>
+                  <p class="privacy-note">
+                    Use fictional or anonymized text. DeepSeek receives your brief and selected excerpts when you draft.
+                    <button id="privacy-settings" class="text-btn" type="button" aria-haspopup="dialog">Privacy settings</button>
+                  </p>
+                  <div id="warning" aria-live="polite" aria-atomic="true"></div>
+                  <div class="actions">
+                    <button id="review" class="plain"><i class="i i-file-text"></i>Review context</button>
+                    <button class="button primary" id="generate">
+                      <i class="i i-sparkles"></i><span id="generate-label">Draft with DeepSeek</span>
+                    </button>
+                  </div>
+                </div>
+                <div id="draft-pane" hidden>
+                  <div class="draft-content">
+                    <div class="draft-engine-line">
+                      <strong id="draft-origin"></strong>
+                      <button type="button" id="show-sources" class="text-btn" hidden></button>
+                    </div>
+                    <label for="final-to">To (email address)</label><input type="email" id="final-to" autocomplete="off" placeholder="name@example.edu">
+                    <label for="draft-subject">Subject</label><input id="draft-subject" maxlength="300">
+                    <label for="draft-body">Email body</label><textarea id="draft-body" rows="8"></textarea>
+                  </div>
+                  <div class="actions draft-actions">
+                    <button class="plain" id="back-to-brief">Edit brief</button>
+                    <button class="button quiet" id="save-draft">Save to history</button>
+                    <button class="button primary" id="mail-app"><i class="i i-mail"></i>Prepare in email app</button>
+                  </div>
+                  <p id="planned-delivery-note" class="inline-pad" hidden></p>
+                  <a id="mail-link" class="handoff-link" hidden>Open this draft in your email app</a>
+                </div>
+              </section>
+              <div id="result-status" role="status"></div>
+              <section id="review-results" class="panel review-panel" aria-labelledby="review-heading" hidden>
+                <div class="panel-head"><h2 id="review-heading"><i class="i i-file-text"></i>Context review</h2></div>
+                <div class="review-content">
+                  <p id="review-status" role="status"></p>
+                  <div id="alerts"></div>
+                  <div id="alternative-row" class="alternative-row" hidden>
+                    <label class="field">Alternative meeting time<select id="alternative-select"></select></label>
+                    <button id="apply-alternative" class="button quiet">Use selected time</button>
+                  </div>
+                  <section id="sources" aria-labelledby="sources-heading" tabindex="-1">
+                    <h3 id="sources-heading">Sources selected for DeepSeek</h3>
+                    <div id="retrieved-history"></div>
+                    <div id="writing-guides" hidden></div>
+                  </section>
+                  <details><summary>Inspect the DeepSeek request</summary><pre id="payload-preview"></pre></details>
+                </div>
+              </section>
+              <div class="quick-heading">
+                <h2>Quick starts</h2>
+                <button id="all-examples" class="text-btn" type="button" aria-haspopup="dialog">
+                  All examples
+                </button>
+              </div>
+              <div id="quick-starts">
+                <button class="start-card" data-example="reply">
+                  <span class="tile-icon mist"><i class="i i-mailbox"></i></span
+                  ><strong>Reply from history</strong><span>Use an earlier email</span
+                  >
+                </button>
+                <button class="start-card" data-example="followup">
+                  <span class="tile-icon sage"><i class="i i-file-text"></i></span
+                  ><strong>Chinese follow-up</strong><span>Use the Rivergate thread</span
+                  >
+                </button>
+                <button class="start-card" data-example="meeting">
+                  <span class="tile-icon sand"><i class="i i-calendar-time"></i></span
+                  ><strong>Professor Tian meeting</strong><span>Open an editable sample</span
+                  >
+                </button>
+                <button class="start-card" data-example="holiday">
+                  <span class="tile-icon lilac"><i class="i i-calendar-event"></i></span
+                  ><strong>Holiday conflict</strong><span>Christmas during office hours</span
+                  >
+                </button>
+                <button class="start-card" data-example="after-hours">
+                  <span class="tile-icon sand"><i class="i i-clock"></i></span>
+                  <strong>Outside working hours</strong><span>A weekday after the 17:00 close</span>
+                </button>
+              </div>
+            </div>
+            <aside class="context">
+              <section class="atlas">
+                <div class="atlas-heading">
+                  <h2><i class="i i-world"></i>Time zones</h2>
+                  <span id="difference"></span>
+                </div>
+                <canvas
+                  id="route"
+                  width="660"
+                  height="214"
+                  aria-label="Map of the sender and recipient time zones"
+                ></canvas>
+                <div class="clock-pair">
+                  <div>
+                    <small><i class="pin sender-pin"></i>You</small><strong id="clock-s">--:--</strong
+                    ><span id="city-s"></span>
+                  </div>
+                  <div>
+                    <small><i class="pin recipient-pin"></i>Recipient</small
+                    ><strong id="clock-r">--:--</strong><span id="city-r"></span>
+                  </div>
+                </div>
+                <div id="meeting-intervals" class="meeting-intervals" hidden></div>
+                <div class="atlas-foot">
+                  <span id="time-date"></span><button id="edit-zone" class="text-btn">Edit zone</button>
+                </div>
+              </section>
+              <section class="panel notes">
+                <div class="panel-head">
+                  <h2><i class="i i-user-edit"></i>Recipient notes</h2>
+                  <button class="text-btn" id="edit-person">Edit</button>
+                </div>
+                <div id="notes-content"></div>
+                <div class="note-footer"><button id="history-button" class="text-btn"><i class="i i-mailbox"></i>Saved email history <i class="i i-chevron-right"></i></button></div>
+              </section>
+            </aside>
+          </div>
+        </section>
+        <section id="view-contacts" hidden>
+          <div class="headline">
+            <div>
+              <h1>Contacts</h1>
+              <p>Keep the greetings, hours, and calendars your recipients have shared.</p>
+            </div>
+            <button id="new-contact" class="button primary"><i class="i i-user-plus"></i>Add contact</button>
+          </div>
+          <div id="directory"></div>
+        </section>
+        <section id="view-profile" hidden>
+          <div class="headline">
+            <div>
+              <h1>My profile</h1>
+              <p>Set the name and local preferences you use when writing to others.</p>
+            </div>
+          </div>
+          <form id="sender-form" class="panel sender-form">
+            <div class="panel-head">
+              <h2><i class="i i-feather"></i>Sender details</h2>
+            </div>
+            <div class="sender-fields">
+              <div class="profile-grid">
+                <label class="field" for="my-name"
+                  >Name for sign-off<input
+                    id="my-name"
+                    maxlength="100"
+                    autocomplete="name"
+                    placeholder="Your name"
+                /></label>
+                <div class="field">
+                  <label for="my-zone">Home time zone</label
+                  ><input id="my-zone" list="zones" required autocomplete="off" />
+                </div>
+              </div>
+              <p class="field-help">
+                Your name fills the closing of new drafts. Your home zone sets the starting point for new
+                messages.
+              </p>
+              <fieldset class="preference-set">
+                <legend>Working days and hours</legend>
+                <div id="my-working-days" class="day-checks" aria-label="Working days"></div>
+                <div class="profile-grid">
+                  <label class="field" for="my-opens">Starts at<input type="time" id="my-opens" required></label>
+                  <label class="field" for="my-closes">Ends at<input type="time" id="my-closes" required></label>
+                </div>
+              </fieldset>
+              <label class="field" for="my-calendar">My holiday calendar
+                <select id="my-calendar" aria-describedby="my-calendar-help"></select>
+              </label>
+              <p class="field-help" id="my-calendar-help">Meeting checks use this calendar and your working hours in your home time zone.</p>
+            </div>
+            <div class="actions">
+              <span id="sender-status" role="status"></span
+              ><button id="save-sender" class="button primary" type="submit">Save profile</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+    <datalist id="zones"></datalist>
+    <dialog id="dialog" aria-labelledby="dialog-title">
+      <div class="dialog-head">
+        <h2 id="dialog-title"></h2>
+        <button id="close-dialog" class="icon-btn" aria-label="Close dialog"><i class="i i-x"></i></button>
+      </div>
+      <div id="dialog-body"></div>
+    </dialog>
+    <dialog id="example-gallery" aria-labelledby="examples-heading">
+      <div class="dialog-head">
+        <h2 id="examples-heading">Writing examples</h2>
+        <button type="button" class="icon-btn" id="close-examples" aria-label="Close examples"><i class="i i-x" aria-hidden="true"></i></button>
+      </div>
+      <div class="gallery-body">
+        <div id="example-tiles">
+          <button type="button" class="scenario-card" data-example="reply">
+            <i class="i i-mailbox"></i><strong>Reply from history</strong><span class="scenario-preview">File an incoming request about the Rivergate seminar.</span>
+          </button>
+          <button type="button" class="scenario-card" data-example="followup">
+            <i class="i i-file-text"></i><strong>Chinese follow-up</strong><span class="scenario-preview">Recall the abstract requirements and review a Christmas meeting across time zones.</span>
+          </button>
+          <button type="button" class="scenario-card" data-example="meeting">
+            <i class="i i-calendar-time"></i><strong>Professor Tian meeting</strong><span class="scenario-preview">Open an editable reference draft with a saved greeting and a 09:00 Shanghai meeting.</span>
+          </button>
+          <button type="button" class="scenario-card" data-example="holiday">
+            <i class="i i-calendar-event"></i><strong>Holiday conflict</strong><span class="scenario-preview">Christmas at 10:00 in New York falls within the office’s usual hours.</span>
+          </button>
+          <button type="button" class="scenario-card" data-example="after-hours">
+            <i class="i i-clock"></i><strong>Outside working hours</strong><span class="scenario-preview">Wednesday at 20:00 in New York is three hours after the office closes.</span>
+          </button>
+          <button type="button" class="scenario-card" data-example="email-holiday">
+            <i class="i i-mail"></i><strong>Holiday email delivery</strong><span class="scenario-preview">Check a planned Christmas email before drafting.</span>
+          </button>
+          <button type="button" class="scenario-card" data-example="greeting">
+            <i class="i i-user-edit"></i><strong>Professor’s preferred greeting</strong><span class="scenario-preview">Confirm how Professor Chen wants to be addressed.</span>
+          </button>
+        </div>
+      </div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
