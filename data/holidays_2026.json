@@ -1,0 +1,60 @@
+{
+  "calendars": {
+    "US_FEDERAL_2026": {
+      "label": "United States — Federal holidays 2026",
+      "years": [2026],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day", "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2026"},
+        {"date": "2026-01-19", "name": "Birthday of Martin Luther King, Jr.", "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2026"},
+        {"date": "2026-02-16", "name": "Washington's Birthday", "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2026"},
+        {"date": "2026-05-25", "name": "Memorial Day", "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2026"},
+        {"date": "2026-06-19", "name": "Juneteenth National Independence Day", "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2026"},
+        {"date": "2026-07-03", "name": "Independence Day (observed)", "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2026"},
+        {"date": "2026-09-07", "name": "Labor Day", "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2026"},
+        {"date": "2026-10-12", "name": "Columbus Day", "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2026"},
+        {"date": "2026-11-11", "name": "Veterans Day", "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2026"},
+        {"date": "2026-11-26", "name": "Thanksgiving Day", "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2026"},
+        {"date": "2026-12-25", "name": "Christmas Day", "source": "https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/#url=2026"}
+      ]
+    },
+    "CHINA_PUBLIC_2026": {
+      "label": "Mainland China — Public holidays 2026",
+      "years": [2026],
+      "holidays": [
+        {"date": "2026-01-01", "name": "New Year's Day", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-01-02", "name": "New Year's Day holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-01-03", "name": "New Year's Day holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-02-15", "name": "Spring Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-02-16", "name": "Spring Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-02-17", "name": "Spring Festival", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-02-18", "name": "Spring Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-02-19", "name": "Spring Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-02-20", "name": "Spring Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-02-21", "name": "Spring Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-02-22", "name": "Spring Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-02-23", "name": "Spring Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-04-04", "name": "Qingming Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-04-05", "name": "Qingming Festival", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-04-06", "name": "Qingming Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-05-01", "name": "International Workers' Day", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-05-02", "name": "International Workers' Day holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-05-03", "name": "International Workers' Day holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-05-04", "name": "International Workers' Day holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-05-05", "name": "International Workers' Day holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-06-19", "name": "Dragon Boat Festival", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-06-20", "name": "Dragon Boat Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-06-21", "name": "Dragon Boat Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-09-25", "name": "Mid-Autumn Festival", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-09-26", "name": "Mid-Autumn Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-09-27", "name": "Mid-Autumn Festival holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-10-01", "name": "National Day", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-10-02", "name": "National Day holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-10-03", "name": "National Day holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-10-04", "name": "National Day holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-10-05", "name": "National Day holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-10-06", "name": "National Day holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"},
+        {"date": "2026-10-07", "name": "National Day holiday", "source": "https://english.www.gov.cn/policies/featured/202511/04/content_WS6909c915c6d00ca5f9a074f7.html"}
+      ]
+    }
+  }
+}
