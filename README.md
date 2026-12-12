@@ -26,7 +26,9 @@ The hosted version uses a JavaScript Worker and a D1 database. It adapts the tea
 
 ## Guest data
 
-Use fictional or anonymized messages. Each guest browser receives a separate workspace. The sender profile stays in that browser. Contacts, imported emails and saved drafts expire after seven days of inactivity. Review snapshots expire after one hour. **Settings → Reset guest workspace** clears the workspace and sender profile. Use this before leaving a shared device.
+Use fictional or anonymized messages. The first visit automatically creates a guest workspace. Reloading the page or returning with the same browser cookie restores that workspace. A different browser profile, a cleared cookie or seven days of inactivity starts a fresh one. There is no registration or cross-device sign-in.
+
+The sender profile stays in browser storage and is matched to the current guest. Contacts, imported emails and saved drafts are stored in the guest database. Review snapshots expire after one hour. On a shared computer, choose **Settings → Reset guest workspace** before handing it to another person. Reset permanently deletes that guest's saved work and opens a fresh workspace.
 
 Generating a draft sends the brief and selected context to DeepSeek. The hosted key stays on the server. Requests are limited to 15 per guest and 150 across the site per UTC day. Each attempt counts, including provider errors. You can still review context when the model is unavailable.
 
@@ -55,6 +57,25 @@ pnpm start
 ```
 
 Open `http://127.0.0.1:7889`. The local preview uses an in-memory database that resets on restart. The hosted build runs independently of this checkout. The Worker entry point is `dist/server/index.js` and requires the `DB` binding with the migrations in `drizzle/`.
+
+## Hosting on Cloudflare
+
+The Worker serves both the interface and the API. Its D1 binding is named `DB`. For a local Cloudflare preview, use the following commands after installing dependencies.
+
+```sh
+pnpm dlx wrangler@4 d1 migrations apply DB --local
+pnpm dlx wrangler@4 dev --local
+```
+
+For a new Cloudflare account, sign in with `pnpm dlx wrangler@4 login`, create a D1 database with `pnpm dlx wrangler@4 d1 create crosstime-woc224-guests`, and set `database_id` in `wrangler.jsonc` to the returned ID. Choose a Workers subdomain in the Cloudflare dashboard if prompted. Then apply the schema, publish the Worker and enter the key at the secret prompt.
+
+```sh
+pnpm dlx wrangler@4 d1 migrations apply DB --remote
+pnpm dlx wrangler@4 deploy
+pnpm dlx wrangler@4 secret put DEEPSEEK_API_KEY
+```
+
+The build runs on each deployment. Keep credentials out of the repository. Separate deployments have independent guest databases and usage counters.
 
 ## Sources and tools
 

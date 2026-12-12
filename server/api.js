@@ -9,7 +9,7 @@ import { buildContext, previewPayload, generateDraft } from "./drafting.js";
 function workspace(guest, env) {
   const contacts = guest.state.contacts;
   return {
-    ...zones, contacts, calendars, languages, default_contact_id: contacts[0]?.id ?? null,
+    ...zones, contacts, calendars, languages, profile_id: guest.profile, default_contact_id: contacts[0]?.id ?? null,
     model: env.DEEPSEEK_MODEL || "deepseek-flash", deepseek_configured: Boolean(env.DEEPSEEK_API_KEY)
   };
 }

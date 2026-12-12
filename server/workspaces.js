@@ -35,19 +35,25 @@ export async function openWorkspace(request, db, create) {
     id = await digest(token);
     row = {state: JSON.stringify(initialState()), version: 0};
     await db.prepare("INSERT INTO guests (id,state,expires) VALUES(?,?,?)").bind(id, row.state, expires).run();
-  } else if (row.expires < expires - 600_000) {
-    await db.prepare("UPDATE guests SET expires=? WHERE id=?").bind(expires, id).run();
+  } else if (row.expires < expires) {
+    await db.prepare("UPDATE guests SET expires=MAX(expires,?) WHERE id=?").bind(expires, id).run();
   }
   if (create) {
     await db.batch(["guests","reviews","usage"].map(table =>
       db.prepare("DELETE FROM " + table + " WHERE expires<=?").bind(now)));
   }
   const cookie = name + "=" + token + "; Path=/; HttpOnly; SameSite=Lax; Max-Age=604800" + (secure ? "; Secure" : "");
-  return new Workspace(db, id, row, cookie);
+  const profile = (await digest("profile:" + id)).slice(0, 32);
+  const expected = request.headers.get("X-CrossTime-Workspace");
+  if (expected && expected !== profile && !create) {
+    throw new Problem("Your guest workspace changed. Refresh before editing.", 409);
+  }
+  return new Workspace(db, id, row, cookie, profile);
 }
 
 class Workspace {
-  constructor(db, id, row, cookie) {
+  constructor(db, id, row, cookie, profile) {
+    this.profile = profile;
     this.db = db;
     this.id = id;
     this.state = JSON.parse(row.state);

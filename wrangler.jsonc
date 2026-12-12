@@ -1,0 +1,16 @@
+{
+  "name": "crosstime-woc224",
+  "main": "dist/server/index.js",
+  "compatibility_date": "2026-06-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "no_bundle": true,
+  "build": { "command": "node scripts/build.js" },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "crosstime-woc224-guests",
+      "migrations_dir": "drizzle"
+    }
+  ]
+}

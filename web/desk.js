@@ -10,7 +10,14 @@ let activeDemo = "", beforeDemoContact = null, demoSenderSchedule = null;
 const requestedDemo = new URLSearchParams(location.search).get("demo");
 const senderStorageKey = "crosstime.writingdesk.sender";
 function displaySenderName() { return activeDemo ? "Sihan Yao" : sender.name; }
-try { sender = JSON.parse(localStorage.getItem(senderStorageKey) || "{}") || {}; } catch {}
+function loadSender(profileId) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(senderStorageKey) || "null");
+    if (profileId && saved?.profile === profileId) return saved.sender || {};
+    if (saved) localStorage.removeItem(senderStorageKey);
+  } catch {}
+  return {};
+}
 const localZone = Intl.DateTimeFormat().resolvedOptions().timeZone || "Asia/Shanghai";
 const atlas = new Image();
 atlas.src = "./assets/atlas.png";
@@ -34,8 +41,10 @@ function options(node, list) {
 function currentContact() { return workspace?.contacts.find(c => c.id === contactId); }
 function status(text) { $("result-status").textContent = text; }
 async function api(path, body, method = body === undefined ? "GET" : "POST") {
+  const headers = body === undefined ? {} : {"Content-Type": "application/json"};
+  if (workspace?.profile_id) headers["X-CrossTime-Workspace"] = workspace.profile_id;
   const response = await fetch("/api/" + path, {
-    method, headers: body === undefined ? {} : {"Content-Type": "application/json"},
+    method, headers,
     body: body === undefined ? undefined : JSON.stringify(body),
     cache: "no-store"
   });
@@ -591,7 +600,7 @@ function settings() {
   reset.disabled = busy;
   const modelStatus = workspace.deepseek_configured ? workspace.model || "DeepSeek" : "DeepSeek temporarily unavailable";
   dialog("Settings", element("h3", "Guest workspace"),
-    element("p", "This browser keeps your sender profile. Your contacts and saved email history belong to this guest session and expire after seven days of inactivity. Reset the workspace before leaving a shared device."),
+    element("p", "A guest workspace opens automatically. Returning in the same browser restores your profile, contacts and saved emails for seven days after your last visit. A new browser or a reset gives you a fresh workspace. Reset before leaving a shared device."),
     element("h3", modelStatus),
     element("p", "Use fictional or anonymized text. Select Review context to see the text and matching excerpts that DeepSeek will receive when you generate a draft. You control delivery in your email app."),
     element("p", "Each guest can request up to 15 drafts a day, subject to the shared demo limit."), reset);
@@ -650,6 +659,11 @@ async function loadExample(requested) {
 }
 async function refreshWorkspace(preferred, initial = false) {
   const data = await api("workspace");
+  if (workspace && data.profile_id !== workspace.profile_id) {
+    returnToBlankWorkspace();
+    return;
+  }
+  if (initial) sender = loadSender(data.profile_id);
   const previous = contactId;
   workspace = data;
   contactId = data.contacts.find(c => c.id === preferred)?.id ?? data.default_contact_id ?? data.contacts[0]?.id ?? null;
@@ -662,7 +676,7 @@ async function refreshWorkspace(preferred, initial = false) {
 }
 function bind() {
   window.addEventListener("storage", event => {
-    if (event.key === "crosstime.reset") returnToBlankWorkspace();
+    if (event.key === "crosstime.reset" || (event.key === senderStorageKey && !event.newValue)) returnToBlankWorkspace();
   });
   for (const key of Object.keys(viewNames)) $("nav-" + key).onclick = () => go(key);
   window.addEventListener("hashchange",() => go(location.hash.slice(1)));
@@ -707,7 +721,7 @@ function bind() {
     if (!workspace.timezones.includes(value("my-zone"))) { $("sender-status").textContent = "Select a time zone from the list."; return; }
     const updated = {name:value("my-name"), ...readSenderSchedule()};
     if (updated.opens >= updated.closes) { $("sender-status").textContent = "Choose an end time later than the start time."; return; }
-    try { localStorage.setItem(senderStorageKey,JSON.stringify(updated)); }
+    try { localStorage.setItem(senderStorageKey,JSON.stringify({profile: workspace.profile_id, sender: updated})); }
     catch { $("sender-status").textContent = "Browser storage is unavailable. Your profile could not be saved."; return; }
     sender = updated;
     if (activeDemo) {

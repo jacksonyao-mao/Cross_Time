@@ -22,6 +22,40 @@ function brief(response) {
   return {review, sender_schedule, contact_id, review_id};
 }
 
+test("guest profiles follow the browser cookie and expire seven days after the latest visit", async t => {
+  const db = localDatabase();
+  const a = browser(db);
+  t.mock.timers.enable({apis:["Date"], now: Date.parse("2026-12-12T10:00:00Z")});
+  const first = await a("workspace");
+  assert.match(first.profile_id, /^[0-9a-f]{32}$/);
+  assert.notEqual((await browser(db)("workspace")).profile_id, first.profile_id);
+  await a("contacts", {alias:"Private guest", timezone:"Asia/Shanghai"});
+  const week = 7 * 86400_000;
+  t.mock.timers.tick(300_000);
+  assert.equal((await a("workspace")).profile_id, first.profile_id);
+  t.mock.timers.tick(week - 1);
+  const returning = await a("workspace");
+  assert.equal(returning.profile_id, first.profile_id);
+  assert.equal(returning.contacts.length, 4);
+  t.mock.timers.tick(week + 1);
+  const expired = await a("workspace");
+  assert.notEqual(expired.profile_id, first.profile_id);
+  assert.equal(expired.contacts.length, 3);
+  await a("reset", {});
+  assert.notEqual((await a("workspace")).profile_id, expired.profile_id);
+});
+
+test("a tab from an earlier guest cannot edit a replacement workspace", async () => {
+  const db = localDatabase();
+  const original = await browser(db)("workspace");
+  const start = await handleApi(new Request("https://example.test/api/workspace"), {DB: db});
+  const cookie = start.headers.get("set-cookie").split(";")[0];
+  const reset = await handleApi(new Request("https://example.test/api/reset", {
+    method:"POST", headers:{Cookie:cookie, "Content-Type":"application/json", "X-CrossTime-Workspace":original.profile_id}, body:"{}"
+  }), {DB:db});
+  assert.equal(reset.status, 409);
+});
+
 test("separate browsers cannot share contacts, imports, drafts or review IDs", async () => {
   const db = localDatabase();
   const a = browser(db);
