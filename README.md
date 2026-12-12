@@ -2,7 +2,7 @@
 
 **WOC 224 · AI for Intercultural Communication** · Sihan Yao and Jiale Yang
 
-[Open the Writing Desk](https://crosstime-woc224.jacksonmaomao.chatgpt.site/) · [Try the Rivergate demo](https://crosstime-woc224.jacksonmaomao.chatgpt.site/?demo=live)
+[Open the Writing Desk](https://crosstime-woc224.crosstime.workers.dev/) · [Try the Rivergate demo](https://crosstime-woc224.crosstime.workers.dev/?demo=live)
 
 CrossTime helps international students write to professors, research supervisors and university offices across time zones. Choose a contact, paste an email or describe your request, then review the greeting, time and relevant correspondence before generating a draft. Visitors can use the hosted app without a GitHub account, installation or personal API key.
 
@@ -10,9 +10,9 @@ CrossTime helps international students write to professors, research supervisors
 
 | Example | What to check |
 | --- | --- |
-| [Reply to Professor Avery](https://crosstime-woc224.jacksonmaomao.chatgpt.site/?demo=reply) | Review saves the incoming email. Draft in English and check the confirmed greeting, December 18 deadline and limit of fewer than 250 words. |
-| [Follow up in Chinese](https://crosstime-woc224.jacksonmaomao.chatgpt.site/?demo=followup) | Check the retrieved Rivergate email. December 26 at 09:00 in Shanghai falls at 20:00 on Christmas Day in New York. Try the December 28 alternative and check both participants’ hours before drafting. |
-| [Confirm a professor’s greeting](https://crosstime-woc224.jacksonmaomao.chatgpt.site/?demo=greeting) | Set and confirm Professor Chen’s preferred greeting. Review a brief with a different greeting to see the warning before generation. |
+| [Reply to Professor Avery](https://crosstime-woc224.crosstime.workers.dev/?demo=reply) | Review saves the incoming email. Draft in English and check the confirmed greeting, December 18 deadline and limit of fewer than 250 words. |
+| [Follow up in Chinese](https://crosstime-woc224.crosstime.workers.dev/?demo=followup) | Check the retrieved Rivergate email. December 26 at 09:00 in Shanghai falls at 20:00 on Christmas Day in New York. Try the December 28 alternative and check both participants’ hours before drafting. |
+| [Confirm a professor’s greeting](https://crosstime-woc224.crosstime.workers.dev/?demo=greeting) | Set and confirm Professor Chen’s preferred greeting. Review a brief with a different greeting to see the warning before generation. |
 
 For a new case, choose **New message**. Under **My profile**, set your time zone, workweek, hours and holiday calendar. In **Contacts**, add a recipient and use **Email history** to import a fictional message from text or an email file. Click **Review context** to see the selected excerpts. Edit the generated draft and choose **Save to history** or **Prepare in email app**. Your mail client handles delivery.
 
